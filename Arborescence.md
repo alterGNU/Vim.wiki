@@ -21,5 +21,5 @@
   └── vimrc
 ```
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/alterGNU/Vim/wiki/home)
 
