@@ -32,4 +32,4 @@ $> tree -L 3 ~/.vim
  └── vimrc                | main configuration file
 ```
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/alterGNU/Vim/wiki/home)

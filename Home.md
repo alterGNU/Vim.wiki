@@ -1,6 +1,6 @@
 # Welcome to ✨ vim wiki ✨
 
-* [Arborescence](Arborescence.md)
-* [Installation](Installation.md)
-* [Mapping](Mapping.md)
-* [Plugins](Plugins.md)
+* [Arborescence](https://github.com/alterGNU/Vim/wiki/arborescence)
+* [Installation](https://github.com/alterGNU/Vim/wiki/installation)
+* [Mapping](https://github.com/alterGNU/Vim/wiki/mapping)
+* [Plugins](https://github.com/alterGNU/Vim/wiki/plugins)
