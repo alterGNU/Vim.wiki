@@ -1,6 +1,5 @@
 # Arborescence
 
-```
 $> tree -L 3 ~/.vim
 ~/.vim
  ├── after/               | files in this directory will be loaded at every Vim starts, AFTER the files in ~/.vim/plugin
@@ -30,6 +29,5 @@ $> tree -L 3 ~/.vim
  ├── templates/           | files in this directory are templates/skeletons used by my `templateur` plugin.
  │   └── wiki_page.txt    | templates used when a wiki page of GPW project is created
  └── vimrc                | main configuration file
-```
 
 [🏠 Home](https://github.com/alterGNU/Vim/wiki/home)
