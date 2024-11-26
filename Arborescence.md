@@ -4,7 +4,7 @@
 $> tree -L 3 ~/.vim
 ~/.vim
  ├── after/               # | files loaded at every Vim starts, AFTER the files in ~/.vim/plugin
- │   └── ftplugin/        # | config. files specific to a filetype:(overwrite vimrc global settings)
+ │   └── ftplugin/        # | config. files specific to a filetype:(overwrite default ftplugin settings)
  │       ├── cpp.vim      # | configuration file of cpp filetype
  │       ├── c.vim        # | configuration file of c filetype
  │       ├── markdown.vim # | configuration file of markdown filetype

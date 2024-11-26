@@ -1,5 +1,7 @@
 # Welcome to ✨ vim wiki ✨
 
+## Structure
+
 * [Arborescence](Arborescence.md)
 * [Installation](Installation.md)
 * [Mapping](Mapping.md)
