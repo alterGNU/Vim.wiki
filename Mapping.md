@@ -5,8 +5,6 @@
 | -------------  | ---------------------- | --------------------------------------------------------------------------- |
 | [F1]           | `:Header42`            | Insert header for 42 school project (see *config/header42.vim*)             |
 | [F2]           | `:Headerstd`           | Insert personnal header (see *config/headerstd.vim*) #TODO                  |
-| [F3]           | `:GenTocGFM`           | Insert TOC, where the cursor is, if in a Markdown file.                     |
-| [F4]           | `:Calendar`            | Calendar from itchyny                                                       |
 | [Leader]+[1]   | `:Titre1<CR>`          | Transform the line under the cursor to a title1                             |
 | [Leader]+[2]   | `:Titre2<CR>`          | Transform the line under the cursor to a title2                             |
 | [Leader]+[3]   | `:Titre2<CR>`          | Transform the line under the cursor to a title3                             |

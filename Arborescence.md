@@ -19,13 +19,11 @@ $> tree -L 3 ~/.vim
  │   ├── templateur.vim   # | Create and insert templates/skeletons
  │   └── titres.vim       # | Create title line
  ├── plugged/             # | Default plug-vim plugin directory
- │   ├── calendar.vim     # | by @itchyny      : Calendar Sync with google calendar and Tasks
  │   ├── gruvbox          # | by @morhetz      : Theme & coloration retro groove
  │   ├── nerdtree         # | by @scrooloose   : File system explorer
  │   ├── norminette-vim   # | by @alexandregv  : Norminette checking using syntastic pluggin
  │   ├── syntastic        # | by @scrooloose   : Syntax checking plugin
  │   ├── vim-man          # | by @vim-utils    : View man pages in vim
- │   ├── vim-markdown-toc # | by @mzlogin      : TOC for Markdown
  │   └── vimwiki          # | by @vimwiki      : Personnal Wiki for vim
  ├── README.md            # | github project readme file
  ├── templates/           # | templates/skeletons used by my `templateur` plugin.
