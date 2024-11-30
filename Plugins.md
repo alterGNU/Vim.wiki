@@ -7,4 +7,4 @@
 - vim-utils/vim-man             : View man pages in vim
 - vimwiki/vimwiki               : Personal Wiki for Vim
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/alterGNU/Vim/wiki/home)

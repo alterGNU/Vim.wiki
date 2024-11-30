@@ -19,4 +19,4 @@ Collection of function and commant to create title line.
     // =[ TITLE2 ]==================================================================
     // -[ TITLE3 ]------------------------------------------------------------------
     ```
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/alterGNU/Vim/wiki/home)

@@ -9,4 +9,4 @@ Commands
   - `:DateDiff <yyyy-mm-dd day hh:mm:ss> <YYYY-MM-DD DAY HH:MM:SS>` = return hh:mm:ss 
   - `:InsertDuration` = search if duration line is set, if not set un possible to calculate, insert value
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/alterGNU/Vim/wiki/home)

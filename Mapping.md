@@ -21,4 +21,4 @@
 | [leader]+[M]   | `:Vman<ss curseur>`    | Affiche dans en Hsplit la page man du mot sous le cuseur                    |
 | [leader]+[CR]  | `:VimWikiVSplit`       | Affiche la page du lien wiki dans un onglet separer verticalement           |
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/alterGNU/Vim/wiki/home)

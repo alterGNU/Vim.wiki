@@ -2,9 +2,9 @@
 
 ## Structure
 
-* [Arborescence](Arborescence.md)
-* [Installation](Installation.md)
-* [Mapping](Mapping.md)
-* [Plugins](Plugins.md)
-* [Home-made](Home-made.md)
+* [Arborescence](https://github.com/alterGNU/Vim/wiki/arborescence)
+* [Installation](https://github.com/alterGNU/Vim/wiki/installation)
+* [Mapping](https://github.com/alterGNU/Vim/wiki/mapping)
+* [Plugins](https://github.com/alterGNU/Vim/wiki/plugins)
+* [Home-made](https://github.com/alterGNU/Vim/wiki/home-made)
 
